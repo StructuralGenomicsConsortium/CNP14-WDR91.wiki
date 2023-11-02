@@ -1,1 +1,0 @@
-This page is the wiki for this project, links are shown to the right
