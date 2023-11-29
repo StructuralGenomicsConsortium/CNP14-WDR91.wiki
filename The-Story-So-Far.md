@@ -8,7 +8,7 @@ WD40 repeat-containing protein 91 (WDR91) is found to be involved in regulation 
 
 ### SAR Guided Synthesis
 
-Based on the SPR results of initial screening and Purchased 20 ![google doc file](https://liveuclac-my.sharepoint.com/:x:/r/personal/ucnv305_ucl_ac_uk/Documents/Summary%20of%20molecule.xlsx?d=w2044feeb95c64295b9c3ffa11bc15928&csf=1&web=1&e=5DpjoW), an analysis of matching pairs has been done - comparing the good binders and bad binders to summarise which structural feature may help with the binding. [matching pairs.pptx](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/files/13349087/matching.pairs.pptx)
+Based on the SPR results of initial screening and Purchased 20 [google doc file](https://liveuclac-my.sharepoint.com/:x:/r/personal/ucnv305_ucl_ac_uk/Documents/Summary%20of%20molecule.xlsx?d=w2044feeb95c64295b9c3ffa11bc15928&csf=1&web=1&e=5DpjoW), an analysis of matching pairs has been done - comparing the good binders and bad binders to summarise which structural feature may help with the binding. [matching pairs.pptx](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/files/13349087/matching.pairs.pptx)
 
 A summary of SAR at this stage.
 ![SAR](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/assets/105892699/4e2c8d87-429b-4b42-889d-a5b485bd43da)
