@@ -2,13 +2,11 @@
 
 [[Rules of Participation]]
 
-[[The Story So Far]]
+[[WDR91]]
 
 [[Origins of this Project]]
 
-[[WDR91]]
-
-
+[[The Story So Far]]
 
 ### Structure-Activity Relationships
 
