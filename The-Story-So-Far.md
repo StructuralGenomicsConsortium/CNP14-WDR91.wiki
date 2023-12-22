@@ -19,5 +19,8 @@ _Need scheme of synthesised molecules_
 
 To understand the binding data and provide better rationale for compound design, @Mohamadshahir15 [deleted and re-docked the original ligand from the crystal structure](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/issues/3) to verify the approach and then started to analyse the matched pairs, [starting with a pair differing in one of the para-aromatic substituents](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/issues/4).
 
-Separately, Prof. Matthieu Schapira and Dr. Conrad Simoben Veranso (UofT) conducted Free energy perturbation (FEP) calculations first on the known actives and inactives (Initial screening list and Purchased 20 list) to first test the validity of the algorithm and the results showed that the ranking of compounds by FEP aligns with the experiment data tendency. (Pics) Subsequently, the designed ones (SAR guided synthesis and suggestions from Dr. Santha Santhakumar) were ranked and 2 of them showed comparable potency and 1 of them showed better potency regarding to the hit.
+Separately, Prof. Matthieu Schapira and Dr. Conrad Simoben Veranso (UofT) conducted free energy perturbation (FEP) calculations first on the known actives and inactives to test the validity of the algorithm. The results showed that the ranking of compounds by FEP aligns well with the experimental data. Subsequently, the set of molecules designed in December 2023 were ranked and 2 showed comparable potency to the crystallised hit compound and 1 showed better potency.
+
 ![predictions](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/assets/105892699/508cd00e-57af-47f2-9313-ca0845b4eb6c)
+
+At the time of writing (Dec 2023) we are waiting on the SPR data for these compounds.
