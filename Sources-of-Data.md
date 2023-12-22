@@ -1,4 +1,4 @@
-[Spreadsheet of all molecules with measured Kd (micromolar) with WDR91 protein](https://liveuclac-my.sharepoint.com/:x:/g/personal/ucnv305_ucl_ac_uk/Eev-RCDGlZVCucP_oRvBWSgB8_xCJQDLBIpox1JFg22Bdg?e=iD5BK4)
+[Spreadsheet of all molecules with measured Kd (micromolar) from SPR with WDR91 protein](https://liveuclac-my.sharepoint.com/:x:/g/personal/ucnv305_ucl_ac_uk/Eev-RCDGlZVCucP_oRvBWSgB8_xCJQDLBIpox1JFg22Bdg?e=iD5BK4)
 
 [Kangping's electronic lab notebook](https://tinyurl.com/KangpingLiu-ELN)
 
