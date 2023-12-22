@@ -11,7 +11,9 @@ In February 2022, [the SPR data on the initial set of 243 compounds](https://git
 SPR binding data were obtained for these additional compounds (need file) and, in combination with the original data, provided a number of instructive [matched pairs](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/files/13349087/matching.pairs.pptx). A summary of SAR at this stage is shown below.
 ![SAR](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/assets/105892699/4e2c8d87-429b-4b42-889d-a5b485bd43da)
 
-During Oct-Dec 2023, @KangpingL synthesised a new set of molecules for evaluation in the SPR assay and shipped these to Toronto in Dec 2023.
+### Round 2 of SAR Guided Synthesis
+
+During Oct-Dec 2023, @KangpingL synthesised a new set of molecules for evaluation in the SPR assay and shipped these to Toronto in Dec 2023 for evaluation in the SPR assay.
 
 _Need scheme of synthesised molecules_
 
