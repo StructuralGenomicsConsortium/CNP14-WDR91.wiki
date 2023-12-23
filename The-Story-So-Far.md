@@ -8,16 +8,18 @@ In February 2022, [the SPR data on the initial set of 243 compounds](https://git
 
 <img width="1016" alt="Screenshot 2023-12-22 at 09 38 10" src="https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/assets/4386101/0f1fd8b9-099f-4e23-a6f0-61c5451309b8">
 
-SPR binding data were obtained for these additional compounds (need file) and, in combination with the original data, provided a number of instructive [matched pairs](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/files/13349087/matching.pairs.pptx). A summary of SAR at this stage is shown below.
+SPR binding data were obtained for these additional compounds [1st Purchased SPR.pptx](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/files/13757880/1st.purchase.May.2023.pptx)
+ and, in combination with the original data, provided a number of instructive [matched pairs](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/files/13349087/matching.pairs.pptx). A summary of SAR at this stage is shown below.
 ![SAR](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/assets/105892699/4e2c8d87-429b-4b42-889d-a5b485bd43da)
 
 ### Round 2 of SAR Guided Synthesis
 
-During Oct-Dec 2023, @KangpingL synthesised a new set of molecules for evaluation in the SPR assay and shipped these to Toronto in Dec 2023 for evaluation in the SPR assay. [Slides for targets](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/files/13757808/Dec.2023.shipments.1.pptx)
+During Oct-Dec 2023, @KangpingL synthesised a new set of molecules for evaluation in the SPR assay and shipped these to Toronto in Dec 2023 for evaluation in the SPR assay. [Slides for targets](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/files/13757882/Dec.2023.shipments.1.pptx) Compounds in red square are add-ons after FEP studies(see section computational modelling).
 
 
 ![page 1](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/assets/105892699/5034e275-fadb-40cb-afbe-672dd79aad39)
-![page 2](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/assets/105892699/1dd312a2-915d-4d01-bdce-a090e71ed3ae)
+![page 2](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/assets/105892699/268d9066-0cfb-4fac-9074-3e58486bbc97)
+
 
 ### Computational Modelling
 
