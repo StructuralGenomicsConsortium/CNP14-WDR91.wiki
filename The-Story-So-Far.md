@@ -13,7 +13,8 @@ SPR binding data were obtained for these additional compounds (need file) and, i
 
 ### Round 2 of SAR Guided Synthesis
 
-During Oct-Dec 2023, @KangpingL synthesised a new set of molecules for evaluation in the SPR assay and shipped these to Toronto in Dec 2023 for evaluation in the SPR assay.
+During Oct-Dec 2023, @KangpingL synthesised a new set of molecules for evaluation in the SPR assay and shipped these to Toronto in Dec 2023 for evaluation in the SPR assay. [Slides for targets](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/files/13757808/Dec.2023.shipments.1.pptx)
+
 
 ![page 1](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/assets/105892699/5034e275-fadb-40cb-afbe-672dd79aad39)
 ![page 2](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/assets/105892699/1dd312a2-915d-4d01-bdce-a090e71ed3ae)
