@@ -18,7 +18,7 @@ During Oct-Dec 2023, @KangpingL synthesised a new set of molecules for evaluatio
 
 
 ![page 1](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/assets/105892699/5034e275-fadb-40cb-afbe-672dd79aad39)
-![page 2](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/assets/105892699/268d9066-0cfb-4fac-9074-3e58486bbc97)
+![page 2](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/assets/105892699/7a817c5a-c417-4b33-937b-5bcaec9d3a16)
 
 
 ### Computational Modelling
