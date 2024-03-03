@@ -2,5 +2,5 @@
 
 [Kangping's electronic lab notebook](https://tinyurl.com/KangpingLiu-ELN)
 
-# Articles about this project
+### Articles about this project
 [SGC Utilizes AI-driven hit-finding technologies to discover novel small molecule ligands for the WDR protein family](https://www.thesgc.org/node/1649725)
