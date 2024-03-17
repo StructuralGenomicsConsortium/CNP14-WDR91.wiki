@@ -23,7 +23,7 @@ During Oct-Dec 2023, @KangpingL synthesised a new set of molecules for evaluatio
 
 ### Computational Modelling
 
-To understand the binding data and provide better rationale for compound design, @Mohamadshahir15 [deleted and re-docked the original ligand from the crystal structure](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/issues/3) to verify the approach and then started to analyse the matched pairs, [starting with a pair differing in one of the para-aromatic substituents](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/issues/4).
+To understand the binding data and provide better rationale for compound design, @Mohamadshahir15 [deleted and re-docked the original ligand from the crystal structure](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/issues/3) to verify the approach and then started to analyse the matched pairs, [starting with a pair differing in one of the para-aromatic substituents](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/issues/4). Another contributor @sherifelsabbagh also [re-docked the original](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/issues/7).
 
 It seems the central phenyl is situated in a [hydrophobic pocket](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/issues/6#issuecomment-1975770324) and is [not easily altered](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/issues/6#issuecomment-1975770388). The role of the terminal hydroxyl group of the original compound is not yet clear, e.g. [here](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/issues/6#issuecomment-1975798391). 
 
