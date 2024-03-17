@@ -25,6 +25,10 @@ During Oct-Dec 2023, @KangpingL synthesised a new set of molecules for evaluatio
 
 To understand the binding data and provide better rationale for compound design, @Mohamadshahir15 [deleted and re-docked the original ligand from the crystal structure](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/issues/3) to verify the approach and then started to analyse the matched pairs, [starting with a pair differing in one of the para-aromatic substituents](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/issues/4).
 
+It seems the central phenyl is situated in a [hydrophobic pocket](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/issues/6#issuecomment-1975770324) and is [not easily altered](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/issues/6#issuecomment-1975770388). The role of the terminal hydroxyl group of the original compound is not yet clear, e.g. [here](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/issues/6#issuecomment-1975798391). 
+
+Compounds with very similar predicted binding poses have quite different experimental binding energies, e.g. [here](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/issues/6#issuecomment-1979539198). 
+
 Separately, Prof. Matthieu Schapira and Dr. Conrad Simoben Veranso (UofT) conducted free energy perturbation (FEP) calculations first on the known actives and inactives to test the validity of the algorithm. The results showed that [the ranking of compounds by FEP aligns well with the experimental data](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/blob/main/File%20Diary/2023/Oct%202023/231031_FEP_WDR91_prelim.pptx). Subsequently, the set of molecules designed in December 2023 [were ranked](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/blob/main/File%20Diary/2023/Nov%202023/WDR91_predictions.pptx) and two showed comparable potency to the crystallised hit compound and 1 (a sulfone designed by @Santha-SGC) showed better potency.
 
 ![predictions](https://github.com/StructuralGenomicsConsortium/CNP14-WDR91/assets/105892699/508cd00e-57af-47f2-9313-ca0845b4eb6c)
