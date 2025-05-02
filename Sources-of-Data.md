@@ -8,5 +8,7 @@
 
 [Kangping's electronic lab notebook](https://tinyurl.com/KangpingLiu-ELN)
 
+[crystal structure.zip](https://github.com/user-attachments/files/20013115/crystal.structure.zip)
+
 ### Articles about this project
 [SGC Utilizes AI-driven hit-finding technologies to discover novel small molecule ligands for the WDR protein family](https://www.thesgc.org/node/1649725)
